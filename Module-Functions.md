@@ -1,10 +1,8 @@
-# Module functions
+# Overview
 
-## Overview
-
-### `hello_world()`
+## `hello_world()`
 Usage: `hello_world([name])`
-#### Arguments
+### Arguments
 - optional: `name`
-#### Returns
+### Returns
 - string: `Hello, World!` or `Hello, {name}!`
