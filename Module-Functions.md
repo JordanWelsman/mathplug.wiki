@@ -62,6 +62,34 @@ Usage: `multiply(<number 1>, <number 2>, [additional number(s)])`
 
 - number: `result`
 
+## `square_root()`
+
+_Returns the root of the argument._
+
+Usage: `square_root(<number>)`
+
+### Arguments
+
+- required: `number: number`
+
+### Returns
+
+- number: `result`
+
+## `square()`
+
+_Returns the argument multiplied by itself._
+
+Usage: `square(<number>)`
+
+### Arguments
+
+- required: `number: number`
+
+### Returns
+
+- number: `result`
+
 ## `subtract()`
 
 _Returns result of subtraction of other arguments on first argument._
