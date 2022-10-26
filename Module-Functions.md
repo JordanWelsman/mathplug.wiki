@@ -62,7 +62,7 @@ Usage: `cube(<number: number>)`
 
 _Returns result of division of other arguments on first argument._
 
-Usage: `divide(<denominator>, <numerator>, [additional numerator(s)])`
+Usage: `divide(<number: denominator>, <number: numerator>, [number: additional numerator(s)])`
 
 ### Arguments
 
@@ -93,7 +93,7 @@ Usage: `exponent(<number: number>, <number: exponent>)`
 
 _Returns the product of arguments._
 
-Usage: `multiply(<number 1>, <number 2>, [additional number(s)])`
+Usage: `multiply(<number: number1>, <number: number2>, [number: additional number(s)])`
 
 ### Arguments
 
@@ -109,7 +109,7 @@ Usage: `multiply(<number 1>, <number 2>, [additional number(s)])`
 
 _Returns the root of the argument._
 
-Usage: `square_root(<number>)`
+Usage: `square_root(<number: number>)`
 
 ### Arguments
 
@@ -123,7 +123,7 @@ Usage: `square_root(<number>)`
 
 _Returns the argument multiplied by itself._
 
-Usage: `square(<number>)`
+Usage: `square(<number: number>)`
 
 ### Arguments
 
@@ -137,7 +137,7 @@ Usage: `square(<number>)`
 
 _Returns result of subtraction of other arguments on first argument._
 
-Usage: `subtract(<subtractor>, <number>, [additional number(s)])`
+Usage: `subtract(<number: subtractor>, <number: number>, [number: additional number(s)])`
 
 ### Arguments
 
