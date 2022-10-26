@@ -14,11 +14,25 @@ Usage: `hello_world([str: name])`
 
 - str: `Hello, World!` or `Hello, {name}!`
 
+## `absolute()`
+
+_Returns the absolute value of the argument._
+
+Usage: `absolute(<number: number>)`
+
+### Arguments
+
+- required: `number: number`
+
+### Returns
+
+- number: `result`
+
 ## `add()`
 
 _Returns sum of numbers passed in._
 
-Usage: `add(<number1>, <number2>, [additional number(s)])`
+Usage: `add(<number: number1>, <number: number2>, [number: additional number(s)])`
 
 ### Arguments
 
@@ -27,6 +41,20 @@ Usage: `add(<number1>, <number2>, [additional number(s)])`
 - optional: `number: additional number(s)`
 
 ### Returns
+
+- number: `result`
+
+## `cube()`
+
+_Returns the argument multiplied by itself, multiplied by itself again._
+
+Usage: `cube(<number: number>)`
+
+### Arguments:
+
+- required: `number: number`
+
+### Returns:
 
 - number: `result`
 
@@ -41,6 +69,21 @@ Usage: `divide(<denominator>, <numerator>, [additional numerator(s)])`
 - required: `number: denominator`
 - required: `number: numerator`
 - optional: `number: additional numerator(s)`
+
+### Returns
+
+- number: `result`
+
+## `exponent()`
+
+_Returns the first argument raised to the second argument._
+
+Usage: `exponent(<number: number>, <number: exponent>)`
+
+### Arguments
+
+- required: `number: number`
+- required: `number: exponent`
 
 ### Returns
 
